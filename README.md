@@ -2,6 +2,8 @@
 
 **Élève ingénieur en 2e année à TELECOM Nancy · Intelligence artificielle et masses de données**
 
+📄 **[Mon CV](https://github.com/IlyesYATTOU/IlyesYATTOU/blob/main/CV-Ilyes-Yattou.pdf)**
+
 J'aime construire des choses ! 
 
 <a href="https://github.com/IlyesYATTOU/IlyesYATTOU/blob/main/projets/lady-bug.md"><img src="images/lady-bug.gif" width="300" alt="IA jouant à Lady Bug"></a>
