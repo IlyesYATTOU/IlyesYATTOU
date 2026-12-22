@@ -3,7 +3,8 @@
 Un interpréteur de commandes en C, destiné à piloter un moteur de Puissance 4 avec une IA.
 
 **Technologies** : C99, appels système POSIX, Make  
-**Contexte** : projet réalisé à TELECOM Nancy · Équipe de 4 · en cours
+**Contexte** : projet réalisé à TELECOM Nancy · Équipe de 4 · en cours  
+**Code** : [minishell-puissance-4](https://github.com/IlyesYATTOU/minishell-puissance-4)
 
 ## Aperçu
 

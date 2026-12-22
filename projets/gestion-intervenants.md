@@ -3,7 +3,8 @@
 Une application web qui suit clients, missions et projets, et propose l'équipe la plus adaptée à une mission.
 
 **Technologies** : Python, Flask, SQLite, JavaScript, Tailwind CSS  
-**Contexte** : projet réalisé à TELECOM Nancy · Équipe de 4 · 2025-2026
+**Contexte** : projet réalisé à TELECOM Nancy · Équipe de 4 · 2025-2026  
+**Code** : [application-gestion-intervenant](https://github.com/IlyesYATTOU/application-gestion-intervenant)
 
 ## Aperçu
 

@@ -3,7 +3,8 @@
 Le jeu d'arcade *Lady Bug* recréé en Python, avec un algorithme génétique qui apprend à y jouer.
 
 **Technologies** : Python, Tkinter, NumPy, PyGAD  
-**Contexte** : projet réalisé à TELECOM Nancy · Équipe de 3 · 2026
+**Contexte** : projet réalisé à TELECOM Nancy · Équipe de 3 · 2026  
+**Code** : [ia-solving-to-lady-bug-game](https://github.com/IlyesYATTOU/ia-solving-to-lady-bug-game)
 
 ## Aperçu
 

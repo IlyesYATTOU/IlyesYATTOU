@@ -3,7 +3,8 @@
 Une application web qui analyse les duos ADC / support de *League of Legends* à haut niveau.
 
 **Technologies** : Python, Flask, SQLite, JavaScript, API Riot  
-**Contexte** : projet en équipe de 2 · 2026
+**Contexte** : projet en équipe de 2 · 2026  
+**Code** : [lol-matchups-stats](https://github.com/IlyesYATTOU/lol-matchups-stats)
 
 ## Aperçu
 

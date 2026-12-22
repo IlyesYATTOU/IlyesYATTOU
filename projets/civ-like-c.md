@@ -3,7 +3,8 @@
 Un jeu de stratégie au tour par tour en C, inspiré de *Civilization*.
 
 **Technologies** : C99, ncurses, SDL2, Make  
-**Contexte** : projet réalisé à TELECOM Nancy · Équipe de 4 · 2026
+**Contexte** : projet réalisé à TELECOM Nancy · Équipe de 4 · 2026  
+**Code** : [civ-like-c](https://github.com/IlyesYATTOU/civ-like-c)
 
 ## Aperçu
 

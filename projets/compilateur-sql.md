@@ -3,7 +3,8 @@
 Un compilateur qui transforme une requête SQL en programme C autonome, capable de lire des fichiers CSV.
 
 **Technologies** : Python, Lark, C99, GitLab CI  
-**Contexte** : projet réalisé à TELECOM Nancy · Équipe de 4 · en cours
+**Contexte** : projet réalisé à TELECOM Nancy · Équipe de 4 · en cours  
+**Code** : [compilateur-sql-vers-c](https://github.com/IlyesYATTOU/compilateur-sql-vers-c)
 
 ## Aperçu
 
