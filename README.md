@@ -1,10 +1,10 @@
-# Bonjour, je suis Ilyes
+# Hello World!
 
 **Élève ingénieur en 2e année à TELECOM Nancy · Intelligence artificielle et masses de données**
 
 📄 **[Mon CV](https://github.com/IlyesYATTOU/IlyesYATTOU/blob/main/CV-Ilyes-Yattou.pdf)**
 
-J'aime construire des choses ! 
+J'aimerais savoir tout ce qu'il est possible de faire avec un ordinateur ! 
 
 <a href="https://github.com/IlyesYATTOU/IlyesYATTOU/blob/main/projets/lady-bug.md"><img src="images/lady-bug.gif" width="300" alt="IA jouant à Lady Bug"></a>
 <a href="https://github.com/IlyesYATTOU/IlyesYATTOU/blob/main/projets/civ-like-c.md"><img src="images/civ-ville.png" width="490" alt="Civ Like C, un jeu de stratégie en C"></a>
